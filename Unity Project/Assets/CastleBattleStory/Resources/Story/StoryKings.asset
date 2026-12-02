@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 817f7694374486b48a92f6c3b1f4fcb1, type: 3}
+  m_Name: StoryKings
+  m_EditorClassIdentifier: Assembly-CSharp::StoryKings
+  blueIdle:
+  - {fileID: 21300000, guid: 0ac7dbd07bf30a643a037a41ef1b9d1e, type: 3}
+  - {fileID: 21300000, guid: 51345525d66e12e4caecbed7f3f29143, type: 3}
+  - {fileID: 21300000, guid: b283012791d18a048b7c98ff1c52d775, type: 3}
+  - {fileID: 21300000, guid: 2a6842eef413a0248b2d98056f37e4dc, type: 3}
+  - {fileID: 21300000, guid: 0b887546d8cdc284da84b899275733f6, type: 3}
+  - {fileID: 21300000, guid: 4bba3dcfdda01fc4ca09a94b547ca2d9, type: 3}
+  - {fileID: 21300000, guid: d60c20a242f22c745acb9773616515a4, type: 3}
+  - {fileID: 21300000, guid: 718c4767dfce77a49b0b24d732f22c9e, type: 3}
+  blueWalk:
+  - {fileID: 21300000, guid: 0772294a686d51c4893afde527cc6aea, type: 3}
+  - {fileID: 21300000, guid: 16733d4e859dcb64da39a96d3af2fe73, type: 3}
+  - {fileID: 21300000, guid: 2200622b9df891f44816792dd07f2da9, type: 3}
+  - {fileID: 21300000, guid: 5733f643e2e57ad489a2366a1742cd2e, type: 3}
+  - {fileID: 21300000, guid: d2bda195819245644a22b2f6914eaca4, type: 3}
+  - {fileID: 21300000, guid: 792238485601b5a498b83ff21424d6da, type: 3}
+  - {fileID: 21300000, guid: b61455c80f493c241b58636e22d45860, type: 3}
+  - {fileID: 21300000, guid: 068aaf7a1c1c6744db553d27da2a2674, type: 3}
+  blueCheer:
+  - {fileID: 21300000, guid: 106339d51973b684596cc76f3ab625a3, type: 3}
+  - {fileID: 21300000, guid: 744c4fc3b01cc704ca9732b16aac3ca5, type: 3}
+  - {fileID: 21300000, guid: e053d614522f243408937d121fc0cfa1, type: 3}
+  - {fileID: 21300000, guid: 333d6e9f0814b93489ad3004debcdf59, type: 3}
+  - {fileID: 21300000, guid: ccb5e389d7ff946468f96668f4a8c9df, type: 3}
+  - {fileID: 21300000, guid: e4af0f9637e940045a8f2f985dd5ce83, type: 3}
+  blueFall:
+  - {fileID: 21300000, guid: d3b9d1a8e3a7e5b4a80b4cc093edaf01, type: 3}
+  - {fileID: 21300000, guid: b984936373849ff429e6807094bb7eea, type: 3}
+  - {fileID: 21300000, guid: 6315af328e8271047af639ee2c3f1d36, type: 3}
+  - {fileID: 21300000, guid: fbd28a6652769244bbfd6f0ebeb0f55f, type: 3}
+  - {fileID: 21300000, guid: 98d157d698cd45649a1f2df647ee62c6, type: 3}
+  - {fileID: 21300000, guid: c785c79ebaad5e047925c2120285bf99, type: 3}
+  - {fileID: 21300000, guid: c63ce22950009f34fa6419db23686920, type: 3}
+  - {fileID: 21300000, guid: 1e7affe00e574d64bac8e59a1df5ee1d, type: 3}
+  - {fileID: 21300000, guid: bcaf015c856731d469cdfad5f78e5d7a, type: 3}
+  - {fileID: 21300000, guid: 04d7e9449b7ca824388c26a93756e495, type: 3}
+  redIdle:
+  - {fileID: 21300000, guid: 4cb9d6aeb68c81445ad1d8d134bcfedd, type: 3}
+  - {fileID: 21300000, guid: be597e9bbc9a45140a0b862629ba9a16, type: 3}
+  - {fileID: 21300000, guid: 18c53bc60321069418830adb480d56db, type: 3}
+  - {fileID: 21300000, guid: 7c5f64ce5a4a60341968dca859691c5d, type: 3}
+  - {fileID: 21300000, guid: 0ac53d08308869b44a0a25b72502bcc2, type: 3}
+  - {fileID: 21300000, guid: b106b99d91a347042bc6dbfc084f35b4, type: 3}
+  - {fileID: 21300000, guid: 12294789925c711409498d1f1578d8af, type: 3}
+  - {fileID: 21300000, guid: 0e8df812d907cfd4282182b4c6f8f746, type: 3}
+  redWalk:
+  - {fileID: 21300000, guid: ab9614f7ba4743d4193a7bbeb9894c98, type: 3}
+  - {fileID: 21300000, guid: 4818e127bdf6c8d458e1aadb73b7a914, type: 3}
+  - {fileID: 21300000, guid: 242fe9a366ffdcd478cc247e6ee9fa27, type: 3}
+  - {fileID: 21300000, guid: c8bb1005cea318541ba498ec1dcc56ee, type: 3}
+  - {fileID: 21300000, guid: a06adb603b7952d499dbd0fa66f056ad, type: 3}
+  - {fileID: 21300000, guid: 89f4978c8c0c2b94cac43a35d0ea4b98, type: 3}
+  - {fileID: 21300000, guid: 2e90ca71b4181e1479f833a704222a79, type: 3}
+  - {fileID: 21300000, guid: 398c7cdbe5ce6ed47a5f26f0e61f8270, type: 3}
+  redCheer:
+  - {fileID: 21300000, guid: a4c513d2062315045925c53472b4188a, type: 3}
+  - {fileID: 21300000, guid: 6d4e11c1a0606624e83125320e133b9d, type: 3}
+  - {fileID: 21300000, guid: da3e2436115993a4187890c1ea458dd9, type: 3}
+  - {fileID: 21300000, guid: 213891001b89b5e4cb5b7f269e651922, type: 3}
+  - {fileID: 21300000, guid: 398ce1c71476f014baea008ff78d6be4, type: 3}
+  - {fileID: 21300000, guid: dcfa8dc97ccfd2842a726970aba46482, type: 3}
+  redFall:
+  - {fileID: 21300000, guid: a94f2013a1743dd4eb55e78e01e63b6b, type: 3}
+  - {fileID: 21300000, guid: a3229cdcbacd12841871d7d15677b9f8, type: 3}
+  - {fileID: 21300000, guid: 15a31017f84964241ad8981d08196cd2, type: 3}
+  - {fileID: 21300000, guid: a25fb5d00e5feca46bf70e67e9667dd1, type: 3}
+  - {fileID: 21300000, guid: dca163bc22cf8f545bde02d15bafce2e, type: 3}
+  - {fileID: 21300000, guid: 98bc6d30eb6b99840a8aefd2201036e1, type: 3}
+  - {fileID: 21300000, guid: fcf784c25d6f7f84b8f51dec9f34717d, type: 3}
+  - {fileID: 21300000, guid: 6d8cbda8304499d46a9bd987a4795dd2, type: 3}
+  - {fileID: 21300000, guid: 6a61bfed06465914195a43ab0e9e9b4c, type: 3}
+  - {fileID: 21300000, guid: 36604120da4703544a4fe2ba2420ebaf, type: 3}

@@ -1,0 +1,101 @@
+# CASTLE BATTLE - STORY DIALOGUE
+# Change any line here (Notepad is fine), save, and the game uses your words.
+# Each line:   key | who says it | the words
+# Only change the words after the second |. Don't change the key.
+# Use \n where you want a new line inside a bubble (or in the letter).
+
+
+# ===== PROLOGUE - The Stolen PS5
+prologue_01 | Blue King | What a wonderful day it is today, can't wait to go and play GTA 6!
+prologue_02 | Blue King | ???
+prologue_03 | Blue King | What does the Red King want rn, that cunt.
+prologue_04 | Letter | I stole your PS5 and I'm gonna be playing GTA 6 on it.\n\nThanks for the gift\n\nxoxo\nRed King
+prologue_05 | Blue King | YOU WON'T GET AWAY WITH THIS, YOU SON OF A BITCH! I'M COMING FOR YOU!
+
+# ===== CHAPTER 1 - before the fight
+ch1_start_01 | Blue King | I finally caught up to you, son of a bitch!
+ch1_start_02 | Red King | Aww, you crying that I stole your PS5? Well, come and try to get it!
+
+# ===== CHAPTER 2 - before the fight
+ch2_start_01 | Red King | Still haven't given up, have you? Haha! Well, this time I got reinforcements again!
+ch2_start_02 | AKAINU | I won't let a bunch of criminals like you ruin the world!
+ch2_start_03 | LUFFY | Shishishishi!
+ch2_start_04 | LUFFY | I won't let you hurt my friends again this time!
+
+# ===== CHAPTER 3 - before the fight
+ch3_start_01 | Blue King | You keep running, you bitch!
+ch3_start_02 | Red King | I outdo you by numbers, you pathetic Blue King!
+ch3_start_03 | GYRO | You won't get away this time, funny little bitch!
+
+# ===== CHAPTER 4 - before the fight
+ch4_start_01 | Red King | You don't seem to want to leave me alone. In love with me much?
+ch4_start_02 | Blue King | SHUT THE FUCK UP AND GIVE ME MY PS5 BACK!
+ch4_start_03 | Red King | Awww, did I touch a nerve?
+ch4_start_04 | Red King | Well, this time I got someone with legendary status. Someone strong and amazing.
+ch4_start_05 | Red King | BEHOLD... BROLY!
+ch4_start_broly | BROLY | I've been itching for a fight!
+ch4_start_06 | GOGETA | I've been waiting for a fine challenge to test my new form.
+
+# ===== CHAPTER 5 - before the fight
+ch5_start_01 | Blue King | For how long will you continue these games?
+ch5_start_02 | Blue King | For how long will you waste our time with your puny games, with your jokes?
+ch5_start_03 | Red King | HAHA! And look at you, a man crying for a possession he lost.
+ch5_start_04 | Red King | But whatever the case, this time I came prepared after the last incident.
+ch5_start_05 | Red King | BEHOLD! You might be familiar with them.
+ch5_start_06 | FRIEZA | Well, if it isn't the little monkeys teamed up.
+ch5_start_07 | FRIEZA | Well, monkeys run in a pack, don't they? Hohohoho!
+ch5_start_08 | Blue King | Well, it seems you brought quite the team forward for this battle...
+ch5_start_09 | Blue King | But I'll have you know I also brought reinforcements of my own. Isn't that right, Ichigo?
+
+# ===== CHAPTER 6 - before the fight
+ch6_start_01 | Blue King | Surrender now, Red King. There doesn't need to be any unnecessary fighting.
+ch6_start_02 | Blue King | Just give me the PS5 and we'll be done with all this foolery.
+ch6_start_03 | Red King | You think I did all this just so I can give up? Just so I can give up on something I started?
+ch6_start_04 | Red King | NO! I'll have the PS5! I'll have GTA 6, and I'll play it and 100% complete it!
+ch6_start_05 | Blue King | Your doom.
+
+# ===== CHAPTER 1 - after fight 1
+ch1_fight1_end_01 | Blue King | Hahaha, I finally got you, you prick! Now give me my PS5 back!
+ch1_fight1_end_02 | Red King | Not so fast there... I'm not alone!
+ch1_fight1_end_03 | Red King | Try to get it now! Muahahaha!
+ch1_fight1_end_04 | NARUTO | Sasuke, this isn't like you, dattebayo! Come back to the Hidden Leaf, leave the Red King!
+ch1_fight1_end_05 | SASUKE | I have to do this, Naruto. I'm in my emo phase now.
+
+# ===== CHAPTER 1 - after fight 2
+ch1_fight2_end_01 | SASUKE | This time it's your win, Naruto.
+ch1_fight2_end_02 | Blue King (scream) | MY FUCKING PS5! NOOOOO!
+
+# ===== CHAPTER 2 - after fight 1
+ch2_fight1_end_01 | Blue King | This time there's nowhere to run!
+ch2_fight1_end_02 | Red King | Farewell again, crybaby!
+ch2_fight1_end_03 | Blue King (scream) | WTF IS THIS BULLSHIT?! HUH?! WHAT?! WHERE IN THE FUCK DID HE COME FROM?! OBSERVATION HAKI? LIGHT SPEED MY ASS!
+
+# ===== CHAPTER 3 - after fight 1
+ch3_fight1_end_01 | Red King | You can never catch us! You need better wheels!
+
+# ===== CHAPTER 4 - after fight 1
+ch4_fight1_end_01 | Red King | Ouuu shi-- we gotta get the fuck out! Move, move! Fast, fast!
+
+# ===== CHAPTER 5 - after fight 1
+ch5_fight1_end_01 | AIZEN | Still haven't learned much, have you? I've always been one step ahead.
+
+# ===== CHAPTER 5 - after fight 2
+ch5_fight2_end_01 | Red King | This will be the last time I'll taste defeat.
+ch5_fight2_end_02 | Red King | Next time I'll be prepared to the utmost limit, so be prepared!
+
+# ===== CHAPTER 6 - after fight 1
+ch6_fight1_end_01 | Red King | No... NO! I'm not done yet! Time to play my last card!
+ch6_fight1_end_02 | GRIFFITH | So you're the ones who stand in his way. Very well.
+
+# ===== FINAL CHAPTER - Guts arrives (in the middle of fight 2)
+ch6_guts_01 | GUTS | GRIFFITH!!!
+ch6_guts_02 | GRIFFITH | Guts...
+
+# ===== THE ENDING (after the final fight) + after-credits
+ending_01 | Red King | I... I only wanted to play GTA 6...
+ending_02 | Blue King | You could've just asked. We could've played together.
+ending_03 | Red King | ...Really?
+ending_04 | Blue King | Really. Now come on, the controller's waiting.
+ending_05 | Red King | ...so who gets the controller next?
+ending_06 | Blue King | Me. Obviously.
+ending_07 | Red King | WHAT?!
